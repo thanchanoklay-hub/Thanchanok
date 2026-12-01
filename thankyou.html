@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ขอบคุณที่สั่งซื้อ — Body Scent</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ปรับแต่งเฉพาะหน้านี้ -->
+  <style>
+    .thanks {
+      display: flex;
+      align-items: center;
+      min-height: calc(100vh - 77px);
+      min-height: calc(100svh - 77px);
+      background: linear-gradient(180deg, var(--ivory) 0%, var(--cream) 100%);
+    }
+    .thanks .container { width: 100%; }
+    .thanks .btn { margin-top: var(--space-4); }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">BODY SCENT</a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section thanks text-center">
+      <div class="container container--narrow">
+        <h1>ขอบคุณที่สั่งซื้อ</h1>
+        <span class="accent-rule" aria-hidden="true"></span>
+        <p class="lead">เราได้รับคำสั่งซื้อของคุณเรียบร้อยแล้ว<br>และจะติดต่อกลับตามช่องทางที่คุณระบุโดยเร็วที่สุด</p>
+        <a class="btn" href="index.html">กลับหน้าแรก</a>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สั่งซื้อสินค้า — Body Scent</title>
+  <meta name="description" content="สั่งซื้อน้ำหอมฉีดตัวและโรลออน Body Scent">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <!-- ปรับแต่งเฉพาะหน้านี้ -->
+  <style>
+    .order-card {
+      padding: var(--space-5) var(--space-4);
+      background: var(--ivory);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+    .order-card .btn { margin-top: var(--space-2); }
+    .field__hint {
+      margin: 0.5rem 0 0;
+      font-size: var(--text-xs);
+      color: var(--ink-soft);
+    }
+    @media (max-width: 520px) {
+      .order-card { padding: var(--space-4) var(--space-3); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">BODY SCENT</a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--cream">
+      <div class="container container--narrow">
+
+        <div class="section__head text-center">
+          <h1>สั่งซื้อสินค้า</h1>
+          <span class="accent-rule" aria-hidden="true"></span>
+          <p class="lead mb-0">กรอกข้อมูลเพื่อยืนยันคำสั่งซื้อ เราจะติดต่อกลับตามช่องทางที่คุณระบุ</p>
+        </div>
+
+        <div class="order-card">
+          <form id="orderForm">
+
+            <div class="field">
+              <label for="customerName">ชื่อลูกค้า</label>
+              <input class="input" type="text" id="customerName" name="customerName" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="contact">เบอร์โทร / Line</label>
+              <input class="input" type="text" id="contact" name="contact" required>
+            </div>
+
+            <div class="field">
+              <label for="items">รายการสินค้า</label>
+              <textarea class="textarea" id="items" name="items" rows="2" style="min-height: 90px;" required></textarea>
+              <p class="field__hint">ต้องการสินค้าเพิ่ม? แก้ไขรายการและยอดรวมได้ หรือ <a class="link-underline" href="product.html">เลือกสินค้าอื่น</a></p>
+            </div>
+
+            <div class="field">
+              <label for="total">จำนวนเงินรวม (บาท)</label>
+              <input class="input" type="number" id="total" name="total" min="0" step="any" inputmode="decimal" required>
+            </div>
+
+            <div class="field">
+              <label for="note">หมายเหตุ <span class="text-muted">(ไม่บังคับ)</span></label>
+              <textarea class="textarea" id="note" name="note" rows="3"></textarea>
+            </div>
+
+            <button class="btn btn--solid btn--block" type="submit">ยืนยันสั่งซื้อ</button>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__bottom" style="border-top: 0; padding-top: 0;">
+        &copy; 2026 Body Scent. สงวนลิขสิทธิ์
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
